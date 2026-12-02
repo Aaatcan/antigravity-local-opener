@@ -1,0 +1,7 @@
+# Machine-local secret token & runtime logs
+token.txt
+opener.log
+*.log
+
+# Compiled locally by install.ps1 from focus-explorer.cs
+focus-explorer.exe
